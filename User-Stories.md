@@ -1,4 +1,3 @@
-## **User Stories for Your Project**
 > **Format:**  
 > _As a [type of user], I want to [action], so that [goal]._
 
