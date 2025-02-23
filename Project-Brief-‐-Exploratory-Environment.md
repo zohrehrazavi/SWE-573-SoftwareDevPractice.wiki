@@ -17,10 +17,13 @@ Concept:
 * Visualize relationships between pieces of content.
 * Collaborate with others on shared topics.
 
-## Next Steps
-* Research user needs and current tools.
-* Define potential features and scenarios.
-* Explore how LLMs like DeepSeek can assist in connecting information.
+## **🔗 Related Documentation**  
+📍 **[Requirements Gathering ‐ Questions](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/wiki/Requirements-Gathering-%E2%80%90-Questions)**  
+📍 **[UML Diagrams - System Overview](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/wiki/UML-Diagrams-%E2%80%90-System-Overview)**  
+📍 **[User Stories - Exploratory Environment](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/wiki/User-Stories)**  
+📍 **[Use Case Scenarios](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/wiki/Use-Case-Scenarios)**  
+📍 **[Conceptual Mind Map](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/wiki/Conceptual-Mind-Map)**  
+
 
 
 
