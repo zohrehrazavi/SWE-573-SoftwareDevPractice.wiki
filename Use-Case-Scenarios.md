@@ -1,85 +1,51 @@
-**Scenarios** provide detailed **real-world** examples of how users interact with the system. They help explain **why** and **how** the platform is useful in practical situations.
+### **📌 Use Case Scenario - Creating a Research Space with AI & Galaxy View**  
+
+#### **👤 User:** Olivia Wilson (Investigator)  
+#### **🎯 Goal:** Create a new research space, document findings, explore AI-suggested topics, and identify connections between different cases.  
 
 ---
 
-## **1️⃣ True Crime Investigation Scenario**  
-👤 **User:** An independent **true crime investigator**  
-🎯 **Goal:** Solve an **unsolved case** by gathering and connecting evidence  
+### **Scenario: Olivia Investigates a Cold Case Using AI & Galaxy View**  
 
-### **Scenario:**
-🔹 Alex, an independent crime investigator, is researching a **cold case**.  
-🔹 They create a **new research space** called “Mystery Case X.”  
-🔹 Alex **uploads case files, news articles, and witness statements** into the system.  
-🔹 They **connect different clues**—such as victim timelines, locations, and suspects.  
-🔹 The **AI suggests** a possible connection between two unrelated suspects based on location data.  
-🔹 Alex **collaborates with other sleuths** in a **shared space**, discussing theories.  
-🔹 After compiling findings, Alex **exports the research as a report** and shares it with online crime forums.  
+🔹 **Step 1: Olivia Logs In & Creates a Research Space**  
+Olivia, an independent investigator, is researching an **unsolved cold case from 1998** involving a missing person named **Emily Carter**. She logs into the **Exploratory Environment platform** and clicks **"Create Space"** to start a new research project.  
 
-🔹 **Outcome:** The research **reveals new insights**, helping move the case forward.  
+🔹 **Step 2: Entering Initial Findings**  
+She names her space **"The Emily Carter Case - 1998"** and starts **typing known details** in the **writing area**:  
+   - Last seen: **March 12, 1998, in Chicago**  
+   - Case Status: **Unsolved**  
+   - Key Evidence: **A red scarf found near a river**  
 
----
+🔹 **Step 3: AI Suggests Related Topics**  
+As she types, the **AI Suggestions Panel** (on the right) automatically analyzes her input and suggests **potentially relevant topics** based on past research and crime databases:  
+✅ **Similar Cases:** "Disappearance of Anna Fields (2005) - Same M.O."  
+✅ **Forensic Reports:** "Red Fabric Fiber Analysis (2001) - Match Found"  
+✅ **Witness Testimonies:** "Reported Sightings of a Woman with a Red Scarf in 2000"  
 
-## **2️⃣ Academic Research Collaboration**  
-👤 **User:** A **PhD student** working on a research paper  
-🎯 **Goal:** Organize multiple research papers and collaborate with colleagues  
+She clicks on **"Red Fabric Fiber Analysis (2001)"**, and the AI automatically **adds a new reference section** in her research space.  
 
-### **Scenario:**
-🔹 Emma, a PhD student, is working on a **thesis about artificial intelligence in medicine**.  
-🔹 She creates a **new research space** called "AI in Healthcare" and adds **academic papers, research notes, and citations**.  
-🔹 Emma links **related studies**, connecting **deep learning models to specific medical applications**.  
-🔹 The **AI suggests** a newly published paper on a similar topic.  
-🔹 She **invites her professor and two colleagues** to collaborate on the research.  
-🔹 Team members **comment on findings** and suggest additional sources.  
-🔹 Emma **exports her research as a structured document** for her thesis.  
+🔹 **Step 4: Entering the Galaxy View**  
+Curious about connections, Olivia scrolls down to enter the **Galaxy View**, a **network visualization of related topics**.  
 
-🔹 **Outcome:** The **organized research process** helps Emma finish her paper efficiently.  
+At the center, she sees a **brightly glowing node labeled "Emily Carter Case - 1998"**. Around it, **smaller nodes (stars)** are connected by **lines (relationships)**, each representing **AI-suggested topics or manually added knowledge points**.  
 
----
+🔹 **Step 5: Discovering a Hidden Connection**  
+- Olivia notices **one node glowing brighter than the others** labeled **"Disappearance of Anna Fields (2005)"**.  
+- She clicks on it, and a **side panel appears**, summarizing details:  
+   - **Anna Fields, 22, disappeared in 2005 in Detroit.**  
+   - **She was last seen wearing a red scarf.**  
+   - **A similar fabric sample was found at the crime scene.**  
 
-## **3️⃣ OSINT (Open-Source Intelligence) Investigation**  
-👤 **User:** A cybersecurity analyst tracking **misinformation campaigns**  
-🎯 **Goal:** Map connections between **fake news sources**  
+- Olivia is **shocked**—this is **eerily similar** to the Emily Carter case.  
+- She **drags a line from "Emily Carter Case - 1998" to "Anna Fields - 2005"**, marking them as **possibly linked cases**.  
+- The AI processes this connection and **highlights a hidden relationship**:  
+   - **A suspect in Anna’s case had lived in Chicago in 1998—the year Emily disappeared.**  
 
-### **Scenario:**
-🔹 Jake, a cybersecurity analyst, is investigating a **network of fake news websites** spreading misinformation.  
-🔹 He creates a research space called **"Disinformation Networks"**.  
-🔹 Jake **adds URLs, social media accounts, and news articles** linked to the fake stories.  
-🔹 The **AI maps connections** between different sites and their shared sources.  
-🔹 Jake **visualizes relationships** between the accounts and notices they are all linked to the same bot network.  
-🔹 He **collaborates with his cybersecurity team**, adding **comments and annotations**.  
-🔹 They export the findings and report the network to the authorities.  
+🔹 **Step 6: Expanding the Investigation**  
+- Olivia clicks on the AI-suggested **suspect profile** and sees **previous police records** showing a **person of interest who was in both cities during the time of the disappearances**.  
+- She **documents her findings**, saves the research space, and **invites two colleagues** to review the case.  
 
-🔹 **Outcome:** The misinformation network is **exposed and flagged** for further action.  
-
----
-
-## **4️⃣ Genealogy & Historical Research**  
-👤 **User:** A **family historian** researching **ancestry connections**  
-🎯 **Goal:** Discover hidden family links across generations  
-
-### **Scenario:**
-🔹 Sarah, a genealogy researcher, is building a **family tree**.  
-🔹 She creates a **research space** called "Ancestry Research - 1800s to Present."  
-🔹 She **adds family records, old photos, and birth certificates**.  
-🔹 Sarah links **family members and historical events**, creating a **timeline of migrations**.  
-🔹 The **AI suggests a link** between her family tree and another existing online database.  
-🔹 Sarah **connects with distant relatives** and **shares her findings**.  
-🔹 She **exports her research into a family history book**.  
-
-🔹 **Outcome:** Sarah **discovers new family connections** and expands her ancestry records.  
-
----
-
-## **5️⃣ Corporate Competitive Intelligence**  
-👤 **User:** A **business analyst** tracking market trends  
-🎯 **Goal:** Gather insights about competitors and emerging technologies  
-
-### **Scenario:**
-🔹 David, a business analyst, is researching **AI trends in the finance industry**.  
-🔹 He creates a research space called **"AI in Finance - Market Analysis"**.  
-🔹 He adds **articles, reports, and financial data** from various sources.  
-🔹 The **AI suggests emerging trends** based on analyzed market reports.  
-🔹 David **connects competitor strategies**, identifying **potential investment opportunities**.  
-🔹 He **collaborates with the strategy team**, and they use the findings for **future decision-making**.  
-
-🔹 **Outcome:** The company gains **valuable insights** and adjusts its strategy accordingly.  
+🔹 **Final Outcome:**  
+✅ **AI Assistance Helps Identify New Leads** – Olivia finds a **connection between two unsolved cases** that was previously overlooked.  
+✅ **Galaxy View Enhances Research Exploration** – The **visual network of topics** makes it easy to spot patterns.  
+✅ **Collaboration Makes the Investigation Stronger** – She **shares the research space** with other investigators for further analysis.  
