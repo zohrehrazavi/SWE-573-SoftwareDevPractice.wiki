@@ -24,6 +24,7 @@ Concept:
 📍 **[Use Case Scenarios](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/wiki/Use-Case-Scenarios)**  
 📍 **[Conceptual Mind Map](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/wiki/Conceptual-Mind-Map)**  
 📍 **[User Storyboard](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/wiki/User-Storyboard)**
+📍 **[Mockups & UI Design](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/wiki/Mockups-&-UI-Design)**
 
 
 
