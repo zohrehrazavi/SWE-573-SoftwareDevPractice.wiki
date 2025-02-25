@@ -32,3 +32,11 @@
 ## Technical Considerations 
 40. What technologies will be used to build the platform? _A: whatever works_
 41. Should it be web-based, mobile, or both? _A: Web based_
+
+
+users can see who joined a topic 
+users can see what are popular topics
+users can see the new topics
+the graphs is collabrated - meaning not special for each users, all the users see the same graph - everyone can connect and disconnet the graph, but users can vote on the connections - 
+someone craeted the borad, he can delet some nodes that are not related - everyone can work on that board and create nodes and connect them together
+a node can be from wikidata - but not necassrily
