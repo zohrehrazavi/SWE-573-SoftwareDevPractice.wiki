@@ -61,17 +61,12 @@ The system will:
 - The system must support **multiple users** interacting with the graph in real time.
 - Graph rendering must be **efficient and responsive**.
 
-### 3.2 Security & Privacy
-- User authentication via **email and password**.
-- **Role-based access control** for moderation.
-- Protection against **spam, bots, and fake content**.
-
-### 3.3 Usability & Accessibility
+### 3.2 Usability & Accessibility
 - The UI should be **intuitive** and easy to navigate.
 - The graph should be **visually clear and interactive**.
 - Support for **keyboard navigation and screen readers**.
 
-### 3.4 Reliability & Maintainability
+### 3.3 Reliability & Maintainability
 - The system should ensure **minimal downtime**.
 - Backups for **discussion threads and research nodes**.
 
