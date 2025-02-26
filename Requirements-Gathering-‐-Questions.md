@@ -1,42 +1,94 @@
-# Questions for Requirements Gathering
-## General Project Understanding
-1. What is the main goal of this platform?_ A: Research web _
-2. Who are the primary users of the platform (e.g., researchers, journalists, hobbyists)? _A: Anyone - whoever is curious - collective minds try to understand something together_
-3. What kind of content will users explore and connect? _A: data types - video, audio, web research, anything that lives on the web_
-4. Should the platform focus on a specific domain (e.g., true crime, academic research, intelligence gathering)?_ A: no - it will be general_
-5. What tools or methods do people currently use for research and connecting information? What problems do they have with these? _A: mind mapping - zoom - white board - miro , ... different types of tools, if a forum then they need to be aggregated and connected together (we need a snapshot or graph or network of the whole situation) - Just En for now - there should be home page, a search on the homepage - using tags for organising the information
-## User Roles & Collaboration
-6. What different user roles should exist? (e.g., viewer, contributor) _A: regular and admin - admin can remove bad content - anybody can start a research and connect and disconnect the nodes - for login an email and password is enough - maybe a short description of the user (who she/he is) - the real name of the users can be hidden _
-7. How will collaboration work? (Real-time or asynchronous?) _A: forum discussion , no live chat is needed, but we need a conversion that is persistant , a discussion panel , the hsitory of the chat should be stored and stay there , users can vote on different takes on the chats_
-8. Should users be able to work on projects individually or only in teams? _A: individually is also possible but the gaol is to work as a team with different collaborators from different places_
-## Content Management & Interaction
-14. Will the platform provide automatic relationship suggestions based on AI/LLMs? _A: AI is not forced, but wikidata is mandatory_
-15. Should users be able to tag and categorize content? _A:  we can predefined tag for the users - in general there should be tags_
-16. Should there be version history and content tracking? _A: yes_
-## Exploration & Research Features
-18. Should the platform allow users to save and revisit their research paths? _A: yes_
-19. Will there be AI-powered recommendations for related content? _A: not mandatory on AI but it's a good idea_
-## Visualization & Relationship Mapping
-23. How should relationships between pieces of content be represented? (e.g., mind maps, graphs, timelines) _A: like a graph or a mindmap , adnan case_
-24. Will users be able to customize or annotate relationships? _A: yes, they can connect the dots_
-26. Should there be different views for different users? (e.g., beginner vs. advanced research mode)
-## Security & Privacy
-28. Should users have control over who can see and edit their content?
-29. How will sensitive or controversial topics be handled? _A: admin can delete the bad content_
-## Integration with LLMs & DeepSeek _A: not mandatory, .f implemented however it can_
-31. How can LLMs assist users in research? (e.g., summarization, entity extraction, content generation)
-32. Should DeepSeek be used for relationship mapping or content recommendation?
-33. How should the AI model interpret and suggest connections between different research points?
-34. Should AI-generated content be labeled to distinguish it from user-generated content?
-35. Will users be able to fine-tune the AI's suggestions based on their needs?
-## Technical Considerations 
-40. What technologies will be used to build the platform? _A: whatever works_
-41. Should it be web-based, mobile, or both? _A: Web based_
+### **General Project Understanding**  
+**Q:** What is the main goal of the platform?  
+**A:** A web platform for research.  
 
+**Q:** Who are the users?  
+**A:** Anyone curious—people working together to understand something.  
 
-users can see who joined a topic 
-users can see what are popular topics
-users can see the new topics
-the graphs is collabrated - meaning not special for each users, all the users see the same graph - everyone can connect and disconnet the graph, but users can vote on the connections - 
-someone craeted the borad, he can delet some nodes that are not related - everyone can work on that board and create nodes and connect them together
-a node can be from wikidata - but not necassrily
+**Q:** What type of content will users explore?  
+**A:** Videos, audio, web research—anything online.  
+
+**Q:** Will the platform focus on a specific topic?  
+**A:** No, it will be general.  
+
+**Q:** What tools do people use for research now? What are the issues?  
+**A:** Tools like mind maps, Zoom, whiteboards, and Miro. Forums exist but lack good connections between content. A clear overview (graph, snapshot, or network) is needed.  
+
+**Q:** What language will the platform support?  
+**A:** English only for now.  
+
+**Q:** What are the key features?  
+**A:** A homepage, a search bar, and tagging for organization.  
+
+---
+
+### **User Roles & Collaboration**  
+**Q:** What user roles will exist?  
+**A:** Regular users and admins. Admins can remove bad content.  
+
+**Q:** How will users collaborate?  
+**A:** Forum-style discussions (not live chat). Conversations will be saved, and users can vote on posts.  
+
+**Q:** Can users work alone or only in teams?  
+**A:** Both. Teams are encouraged, but individuals can contribute too.  
+
+**Q:** How will users log in?  
+**A:** Email and password.  
+
+**Q:** Will user profiles show real names?  
+**A:** No, but users can add a short bio.  
+
+---
+
+### **Content Management & Interaction**  
+**Q:** Will the platform suggest connections using AI?  
+**A:** AI is optional, but Wikidata integration is required.  
+
+**Q:** Can users tag and organize content?  
+**A:** Yes, with predefined tags.  
+
+**Q:** Will there be version history?  
+**A:** Yes.  
+
+---
+
+### **Exploration & Research Features**  
+**Q:** Can users save and revisit research?  
+**A:** Yes.  
+
+**Q:** Will AI suggest related content?  
+**A:** It’s not required, but it could be useful.  
+
+---
+
+### **Visualization & Relationship Mapping**  
+**Q:** How will content relationships be shown?  
+**A:** As a graph or mind map (like in the *Adnan case*).  
+
+**Q:** Can users customize or label connections?  
+**A:** Yes, they can connect and adjust relationships.  
+
+---
+
+### **Security & Privacy**  
+**Q:** How will controversial topics be handled?  
+**A:** Admins can remove inappropriate content.  
+
+---
+
+### **Technical Details**  
+**Q:** What technologies will be used?  
+**A:** No preference—whatever works.  
+
+**Q:** Will it be web-based or mobile?  
+**A:** Web-based.  
+
+**Q:** What additional features should be included?  
+- Users can see who joined a topic.  
+- Users can view trending and new topics.  
+- The graph is shared—everyone sees the same one.  
+- Users can connect or disconnect nodes, but connections can be voted on.  
+- The board creator can delete unrelated nodes.  
+- Anyone can add and connect new nodes.  
+- Some nodes can come from Wikidata, but it's not required.  
+
