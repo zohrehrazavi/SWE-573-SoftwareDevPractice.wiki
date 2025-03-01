@@ -8,8 +8,8 @@ The system will:
 - Allow users to create, connect, and disconnect research nodes.
 - Support data sources such as **Wikidata** and user-generated content.
 - Provide a shared **graph-based visualization** of research findings.
-- Enable **persistent discussions** and voting on research connections.
-- Offer role-based user access with admin moderation.
+- Enable **persistent discussions on research topics through a messaging forum**.
+- Users can create accounts and contribute under an alias, while guests can only view research boards.
 
 ### 1.3 Definitions, Acronyms, and Abbreviations
 - **Node**: A data point in the research graph.
@@ -18,57 +18,19 @@ The system will:
 - **LLM**: Large Language Models (AI-powered analysis tools, optional integration).
 
 ## 2. Functional Requirements
-
-### 2.1 User Roles & Access
-- **Regular Users**:
-  - Can create and edit research nodes.
-  - Can connect and disconnect nodes.
-  - Can participate in discussions.
-  - Can vote on connections.
-- **Admins**:
-  - Can perform all user actions.
-  - Can moderate and remove inappropriate content.
-  - Can delete unrelated or incorrect connections.
-
-### 2.2 Graph-Based Visualization
-- Users can **add new nodes** manually or pull from **Wikidata**.
-- Nodes can be **connected or disconnected**, forming a research map.
-- The graph is **shared**, meaning all users see the same structure.
-- Users can **annotate** connections with supporting explanations.
-- Voting system to evaluate connections.
-
-### 2.3 Search & Tagging System
-- Users can **search** for nodes by keyword.
-- Predefined **tags** will help categorize research topics.
-
-### 2.4 Discussion & Collaboration
-- Users can open discussions under specific nodes.
-- Discussions are **persistent** and stored with version history.
-- Users can reply, upvote/downvote discussions.
-
-### 2.5 Content Management & Moderation
-- Admins can **flag and remove inappropriate content**.
-- Users can **report incorrect information** for review.
-- Version history allows tracking of **edits and deletions**.
-
-### 2.6 Wikidata & External Data Integration
-- Users can import nodes from **Wikidata**.
-- External data sources can be **linked** to research topics.
+* Users can **create research boards** by entering descriptions and titles.
+* The platform **automatically extracts key details** (e.g., names, locations, objects) from user input.
+* Users can **approve, edit, or remove** extracted details.
+* The system **suggests relevant entries from Wikidata** where applicable.
+* **Graph visualization** dynamically updates as users add new data.
+* Users can **search and filter boards** by tags.
+* Users can **collaborate** by adding new findings to existing boards.
+* Users can **participate in discussions through a dedicated forum within each research board.**
 
 ## 3. Non-Functional Requirements
-
-### 3.1 Performance & Scalability
-- The system must support **multiple users** interacting with the graph in real time.
-- Graph rendering must be **efficient and responsive**.
-
-### 3.2 Usability & Accessibility
-- The UI should be **intuitive** and easy to navigate.
-- The graph should be **visually clear and interactive**.
-- Support for **keyboard navigation and screen readers**.
-
-### 3.3 Reliability & Maintainability
-- The system should ensure **minimal downtime**.
-- Backups for **discussion threads and research nodes**.
+* The system should support **real-time updates** for new contributions.
+* The **chat feature** should enable threaded discussions on research cases.
+* The platform should be **accessible via web** with a responsive UI.
 
 ## 4. External Interfaces
 
