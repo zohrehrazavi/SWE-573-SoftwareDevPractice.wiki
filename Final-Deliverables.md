@@ -6,7 +6,7 @@ This page summarizes all final deliverables submitted for the course project.
 |------------------------|------|
 | GitHub Repository      | [https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice) |
 | Deployment URL         | [https://connectthedots.up.railway.app](https://connectthedots.up.railway.app) |
-| Final Report (PDF/Docx) | [Google Doc](https://docs.google.com/document/d/147mr-Tp00YKOyuQgIjI9NdbIxhDlb7L-W5WpmPb499s/edit?usp=sharing) |
+| Final Report (PDF/Docx) | [Google Doc](https://docs.google.com/document/d/147mr-Tp00YKOyuQgIjI9NdbIxhDlb7L-W5WpmPb499s/edit?usp=sharing) / [PDF](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/blob/main/deliverables/SWE%20573%20Final%20report.pdf) |
 | GitHub Release (v0.9)  | [https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/releases/tag/v0.9](https://github.com/zohrehrazavi/SWE-573-SoftwareDevPractice/releases/tag/v0.9) |
 | Demo Video             | [https://drive.google.com/file/d/1Iymv8TuBVN6wqZJIQcPFhsJKNFGGpmdv/view?usp=sharing](https://drive.google.com/file/d/1Iymv8TuBVN6wqZJIQcPFhsJKNFGGpmdv/view?usp=sharing) |
 
