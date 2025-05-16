@@ -1,4 +1,6 @@
 Welcome to the SWE-573-practice wiki!
+## Final Deliverables
+* [Final Deliverables](Final-Deliverables)
 ## Mind Map Structure
 * [Mind Map Structure](Conceptual-Mind-Map)
 ## Mockups
